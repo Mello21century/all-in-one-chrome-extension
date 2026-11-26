@@ -1,0 +1,8 @@
+node_modules
+.output
+.wxt
+public/ubol
+public/tech
+.svelte-check
+dist
+.claude
